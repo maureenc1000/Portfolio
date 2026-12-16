@@ -16,7 +16,7 @@ National Database of Childcare Prices (U.S. Department of Labor): 34,567 county-
 3. National price trend by age group
 4. Overall price vs. household income over time
 
-A Tableau version is in `Milestone5.twbx`.
+A Tableau version is in `Milestone5.twbx`. Screenshots of the dashboard and the state map are in `screenshots/`.
 
 ## Files
 | File | What it is |
@@ -25,6 +25,7 @@ A Tableau version is in `Milestone5.twbx`.
 | `nationaldatabaseofchildcareprices_raw.xlsx` | The data the notebook uses (not included, too large; see How to run) |
 | `nationaldatabaseofchildcareprices_milestone.xlsx` | Data source for the Tableau workbooks |
 | `Milestone5.twbx`, `Milestone3.twb`, `Milestone5.twb` | Tableau workbooks (the `.twb` files point to the data file's original location, so open the packaged `.twbx`) |
+| `screenshots/` | Screenshots of the Tableau dashboard and state map, for anyone without Tableau |
 
 ## Tools
 Python (pandas, matplotlib, seaborn, Plotly), Tableau
