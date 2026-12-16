@@ -51,6 +51,7 @@ Python (pandas, NumPy, scikit-learn, matplotlib, seaborn), SQLite via Python's b
 | `churn_risk_scores.csv` | Customer-level risk scores exported by the notebook (data source for Power BI) |
 | `Retail Churn Risk Report.pbix` / `.pdf` | Power BI dashboard and a PDF export of it |
 | `requirements.txt` | Python package versions used |
+| `screenshots/` | Screenshot of the Power BI dashboard |
 
 ## How to run
 Install the packages in `requirements.txt`, keep the CSV in the same folder as the notebook, and run all cells. The notebook rewrites `churn_risk_scores.csv`.
