@@ -17,7 +17,7 @@ TSA complaint counts by airport, month, category and subcategory (January 2015 t
 **Calls to action (from the original report):** find out why the Expedited Passenger Screening Program generates so many complaints, review calls or shadow employees to improve customer interactions, and look into month-to-month swings for seasonal patterns.
 
 ## Dashboard
-`DSC640_Week9and10.twbx` (open in Tableau): choropleth map of complaints by airport, yearly trend line, stacked bars of categories by year, top 25 subcategories, a slope chart of the top 5 categories, and a box plot of monthly variability. `Airport Map.twb` is a separate map sheet.
+`DSC640_Week9and10.twbx` (open in Tableau): choropleth map of complaints by airport, yearly trend line, stacked bars of categories by year, top 25 subcategories, a slope chart of the top 5 categories, and a box plot of monthly variability. `Airport Map.twb` is a separate map sheet. Screenshots of each view are in `screenshots/`.
 
 ## Files
 | File | What it is |
@@ -27,6 +27,7 @@ TSA complaint counts by airport, month, category and subcategory (January 2015 t
 | `complaints-by-airport.csv`, `complaints-by-category.csv` | The same counts at higher levels (not needed by the ETL) |
 | `complaints_data_For_Visuals.zip` | Output file used by Tableau (zipped; the ETL notebook also rebuilds it) |
 | `DSC640_Week9and10.twbx`, `Airport Map.twb` | Tableau workbooks |
+| `screenshots/` | Screenshot of each dashboard view, for anyone without Tableau |
 
 ## Tools
 Python (pandas, matplotlib), Tableau
